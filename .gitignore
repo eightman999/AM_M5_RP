@@ -1,2 +1,15 @@
 .DS_Store
 .idea/
+report/main.aux
+report/main.fdb_latexmk
+report/main.fls
+report/main.lof
+report/main.log
+report/main.lot
+report/main.out
+report/main.pdf
+report/main.tex
+report/main.toc
+output/pdf/robot_design_engineering_report.pdf
+output/pdf/robot_design_engineering_report.pdf
+tools/__pycache__/point_cloud_viewer.cpython-314.pyc
