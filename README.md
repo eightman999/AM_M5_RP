@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # AM_M5_SEN0628_x3_0pm50_CorridorAvoid
 
 M5StickC Plus + Arduino Mega + SEN0628(8x8 ToF)x3 + BMA400 構成の、通路追従・障害物回避スキッドステアロボット。
@@ -161,3 +163,7 @@ PCをM5の SoftAP(`M5_POINT_CLOUD`)に接続してから起動する。追加の
 ## 詳細パラメータ
 
 各定数の意味・調整時の挙動変化・相互依存関係は [PARAMETERS.md](PARAMETERS.md) を参照。
+
+---
+
+**Sponsor:** If this project is useful to you, consider [sponsoring @eightman999](https://github.com/sponsors/eightman999).
