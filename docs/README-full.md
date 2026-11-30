@@ -1,4 +1,4 @@
-![Banner](./.github/banner.svg)
+![Banner](../.github/banner.svg)
 
 # AM_M5_SEN0628_x3_0pm50_CorridorAvoid
 
